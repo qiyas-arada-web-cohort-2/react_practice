@@ -1,4 +1,10 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
+import RegisterPage from "./pages/RegisterPage";
+// ...
+import LoginPage from "./pages/LoginPage";
+// ...
+<Route path="/login" element={<LoginPage />} />;
+<Route path="/register" element={<RegisterPage />} />;
 import Header from "./components/Header";
 import Home from "./pages/Home";
 import Products from "./pages/Products";
